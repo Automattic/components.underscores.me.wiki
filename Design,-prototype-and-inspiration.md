@@ -2,7 +2,7 @@
 
 Dropmark: http://karmatosed.dropmark.com/273895
 
-![](https://themedevp2.files.wordpress.com/2015/11/2015-11-04-at-15-35.png)
+![](https://cldup.com/SgWrjBCiNC.png)
 
 ## Prototype: 
 
