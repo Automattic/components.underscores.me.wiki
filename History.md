@@ -2,12 +2,12 @@ The original website for Components was created by Automattic's Theme Team at a 
 
 This page contains some of the original inspiration and design artifacts for the Components website.
 
-## Design inspiration:
+## Design inspiration
 
 Dropmark: http://karmatosed.dropmark.com/273895
 
 ![](https://cldup.com/SgWrjBCiNC.png)
 
-## Prototype: 
+## Prototype
 
 Marvel App: https://marvelapp.com/gj3e41
