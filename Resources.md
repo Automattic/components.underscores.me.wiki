@@ -1,1 +1,2 @@
-Resources
+* [ThemeShaper posts about Components](https://themeshaper.com/tag/components/)
+
